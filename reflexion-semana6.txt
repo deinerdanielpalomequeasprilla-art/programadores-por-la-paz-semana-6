@@ -1,0 +1,7 @@
+Reflexión Semana 6: POST
+
+Aprendí que el método POST sirve para enviar datos al servidor, no solo pedirlos como GET. 
+Es útil para crear registros como incidencias comunitarias porque manda información nueva.
+La diferencia clave es que POST envía datos en el body con -d, mientras GET los pone en la URL.
+Con Express uso app.post() y req.body para recibir esos datos.
+Esto me sirve para hacer aplicaciones donde los usuarios reporten problemas reales.
