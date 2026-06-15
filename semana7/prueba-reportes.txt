@@ -1,0 +1,14 @@
+PRUEBA API /reportes
+
+POST usado:
+curl -X POST http://localhost:3000/reportes -H "Content-Type: application/json" -d '{"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}'
+
+Respuesta: {"mensaje":"Reporte registrado","reporte":{"id":1,"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}}
+
+GET usado:
+curl http://localhost:3000/reportes
+
+Respuesta: [{"id":1,"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}]
+
+CONCLUSIÓN: El método GET consulta y devuelve en JSON todos los reportes guardados con POST. La API funciona correctamente.
+
